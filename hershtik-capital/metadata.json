@@ -1,6 +1,0 @@
-{
-  "name": "Hershtik Capital",
-  "description": "Premium corporate website for Hershtik Capital, a leading US Real Estate Investment & Development firm focusing on strategic, high-yield residential portfolio management.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
