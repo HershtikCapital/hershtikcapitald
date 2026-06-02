@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", "Inter", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand-dark: #0A192F;
+  --color-brand-medium: #112240;
+  --color-brand-light: #172A45;
+  --color-brand-gold: #C5A059;
+  --color-brand-gold-hover: #D4AF37;
+}
+
+/* Base custom styles to enforce Elegant Dark defaults globally */
+body {
+  font-family: var(--font-sans);
+  background-color: #0A192F;
+  color: #f8fafc;
+}
+
+/* Custom scrollbar to match the high-end dark system style */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0A192F;
+}
+::-webkit-scrollbar-thumb {
+  background: #172A45;
+  border-radius: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C5A059;
+}
